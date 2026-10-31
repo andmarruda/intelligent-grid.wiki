@@ -97,4 +97,6 @@ What you get out of the box:
 - Percents are fractions (`0.15` is 15%).
 - Field names cannot contain `.` or `$` (reserved by SorlaDB).
 
+Using React, Vue, Svelte or Angular? See [React, Vue, Svelte and Angular](React-Vue-Svelte-and-Angular).
+
 Next: [Columns](Columns) · [Grid options](Grid-options) · [Examples](https://andmarruda.github.io/intelligent-grid/examples/index.html)

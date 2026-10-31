@@ -10,6 +10,7 @@ to the Sorla query language, and a formula engine adds Excel calculations on top
 | Page | What it covers |
 |---|---|
 | [Getting started](Getting-started) | Install, ES module / CommonJS / browser bundle, SorlaDB setup, the first grid |
+| [React, Vue, Svelte and Angular](React-Vue-Svelte-and-Angular) | Ready-made components for each framework, how they map props, events and the instance |
 | [Grid options](Grid-options) | Every constructor option |
 | [Columns](Columns) | Column schema, types, formats, rendering, hidden columns |
 | [Sorting & filtering](Sorting-and-filtering) | Multi-column sort, AutoFilter menu, filter model, search |

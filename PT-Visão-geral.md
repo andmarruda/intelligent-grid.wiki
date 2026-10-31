@@ -10,6 +10,7 @@ para a linguagem de consulta do Sorla e um motor de fórmulas adiciona os cálcu
 | Página | O que aborda |
 |---|---|
 | [Primeiros passos](PT-Primeiros-passos) | Instalação, ES module / CommonJS / bundle para navegador, configuração do SorlaDB, a primeira grade |
+| [React, Vue, Svelte e Angular](PT-React-Vue-Svelte-e-Angular) | Componentes prontos para cada framework, como mapeiam props, eventos e a instância |
 | [Opções da grade](PT-Opções-da-grade) | Todas as opções do construtor |
 | [Colunas](PT-Colunas) | Esquema de colunas, tipos, formatos, renderização, colunas ocultas |
 | [Ordenação e filtros](PT-Ordenação-e-filtros) | Ordenação por várias colunas, menu AutoFiltro, modelo de filtros, busca |

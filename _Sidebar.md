@@ -4,6 +4,7 @@
 
 - [Overview](Overview)
 - [Getting started](Getting-started)
+- [React, Vue, Svelte and Angular](React-Vue-Svelte-and-Angular)
 - [Grid options](Grid-options)
 - [Columns](Columns)
 - [Sorting & filtering](Sorting-and-filtering)
@@ -36,6 +37,7 @@
 
 - [Visão geral](PT-Visão-geral)
 - [Primeiros passos](PT-Primeiros-passos)
+- [React, Vue, Svelte e Angular](PT-React-Vue-Svelte-e-Angular)
 - [Opções da grade](PT-Opções-da-grade)
 - [Colunas](PT-Colunas)
 - [Ordenação e filtros](PT-Ordenação-e-filtros)
